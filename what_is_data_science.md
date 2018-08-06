@@ -14,3 +14,5 @@ _Wikipedia_
 - Data Science is closely related to Statistics -- some would say its a branch of statistics
 - Machine Learning is closely related to Data Science and Statistics
 - Modern Artificial Intelligence is tightly related to Machine Learning
+
+_Remind me again about Statistics?_
