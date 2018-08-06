@@ -1,0 +1,10 @@
+Welcome to the hack_2018 wiki!
+
+# Goal: Very Brief Introduction to a Data Science Approach to Civic Data
+
+# Topics
+1. What is Data Science and How is it Different?
+2. Key Concepts
+3. Tools (used here)
+4. Demonstration Micro Project
+5. Concluding Thoughts
