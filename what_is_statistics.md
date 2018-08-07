@@ -6,8 +6,9 @@ _Wikipedia_
 
 ## Some Key Points
 
-- Much of statistics works with probabilities and stochastic data ("randomly determined; having a random probability distribution or pattern that may be analyzed statistically but may not be predicted precisely.")
-- Probability theory provides a mathematic foundation for much of statistics
+- Much of statistics works with probabilities and stochastic data
+- Stochastic data is "randomly determined; having a random probability distribution or pattern that may be analyzed statistically but may not be predicted precisely."
+- And so mathematical probability theory provides a foundation for much of statistics
 - Statistics often works with "incomplete data" -- that is data that has been sampled from a larger population
 - There are two main branches of statistics: descriptive statistics and inferential statistics
 - Descriptive statistics is often concerned with summarizing data

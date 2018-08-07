@@ -18,7 +18,7 @@ During the preliminary stage the customer concerns and needs are analyzed. Poten
 
 ## Data Wrangling
 
-This step involves cleaning the data and reshaping it into a readily usable form for performing data science. This is often the most labor intensive part of the process and often takes up to 80% of the project's time.
+This step involves cleaning the data and reshaping it into a readily usable form for performing data science. This is often the most labor intensive part of the process and can take up to 80% of the project's time.
 
 ## Hypothesis Formation and Modeling
 
@@ -34,7 +34,7 @@ It is likely that different models will be compared against each other. Plots an
 
 ## Deployment
 
-Deployment takes the form of packaging the model so that it can be run repeatably against new data and the predictions it makes input into other systems. Machine Learning frameworks typically offer ways to do this.
+Deployment takes the form of packaging the model so that it can be run repeatably against new data and the predictions or other data science products (visualizations, reports, etc.) it makes input into other systems. Machine Learning frameworks typically offer ways to do this.
 
 ## Operations
 
