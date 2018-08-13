@@ -1,4 +1,4 @@
-# The Steps in a Data Science Project
+# The Steps in a Data Science Project (#4)
 
 (from various sources)
 
@@ -22,7 +22,9 @@ This step involves cleaning the data and reshaping it into a readily usable form
 
 ## Hypothesis Formation and Modeling
 
-In this stage the data is explored, visualizations are created and various statistical tests are run to characterize the data at hand. Preliminary plots and simple models might be used to test possible relationships among the data features.
+In this stage the data is explored, visualizations are created and various statistical tests are run to characterize the data at hand. Preliminary plots and simple models might be used to test possible relationships among the data features
+
+Feature engineering - transformations on the input data to improve the performance of models - is performed.
 
 Once a satisfactory concept is formed modeling in earnest is begun. Full models are built and evaluated.
 
@@ -31,6 +33,8 @@ Once a satisfactory concept is formed modeling in earnest is begun. Full models 
 Of particular importance is to validate the model via various techniques such as testing its quality of predictions against data that has been held back during the "learning phase".
 
 It is likely that different models will be compared against each other. Plots and visualizations may be created to make the operation of the model clearer.
+
+Very often model development is iterative and the previous steps are revisited until a satisfactory outcome is attained.
 
 ## Deployment
 
