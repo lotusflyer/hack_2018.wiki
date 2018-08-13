@@ -1,6 +1,14 @@
 # Tools for Data Science Analytics (#5)
 
-There are many tools for doing statistical analysis, visualizations and predictive analytics. Some of the older and very widely used commercial tools would include SPSS and SAS. Commercial numerical analysis computing tools include MATLAB and Mathmatica.
+There are _many_ tools for doing statistical analysis, visualizations and predictive analytics.
+
+Some of the older and very widely used commercial tools would include SPSS and SAS.
+
+Open Source Tools include RapidMiner, the statistics programming language R and its libraries, the general purpose programming language Python and its libraries.
+
+Commercial numerical analysis computing tools include MATLAB and Mathmatica.
+
+Even Microsoft Excel has plug-ins for Machine Learning which connect to Azure cloud services.
 
 Advanced Analytics tools can provide a drag and drop GUI or a programming language or both.
 
