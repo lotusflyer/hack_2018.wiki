@@ -1,4 +1,4 @@
-# What is Machine Learning? (#3)
+# What is Machine Learning?
 
 Machine learning is a subset of artificial intelligence in the field of computer science that often uses _statistical techniques_ to give computers the ability to "learn" (i.e., progressively improve performance on a specific task) with data, without being explicitly programmed. [...]  Machine learning is closely related to (and often overlaps with) computational statistics, which also focuses on _prediction-making_ through the use of computers [...] Within the field of data analytics, machine learning is a method used to _devise complex models and algorithms_ that lend themselves to prediction; in commercial use, this is known as predictive analytics. These analytical models allow researchers, data scientists, engineers, and analysts to "produce reliable, repeatable decisions and results" and uncover "hidden insights" through learning from historical relationships and trends in the data.
 

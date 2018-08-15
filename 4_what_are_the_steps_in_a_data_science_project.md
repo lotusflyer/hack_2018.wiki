@@ -1,4 +1,4 @@
-# The Steps in a Data Science Project (#4)
+# The Steps in a Data Science Project
 
 (from various sources)
 

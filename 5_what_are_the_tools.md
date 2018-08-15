@@ -1,4 +1,4 @@
-# Tools for Data Science Analytics (#5)
+# Tools for Data Science Analytics
 
 There are _many_ tools for doing statistical analysis, visualizations and predictive analytics.
 

@@ -1,4 +1,4 @@
-# What is Data Science? (#1)
+# What is Data Science?
 
 Not only is Data Science being applied in many commercial settings it has great relevance to the pursuit of public good. For example, the University of Chicago Data Science for the Public Good has delivered 100s of projects in the areas of
 - Environment,
