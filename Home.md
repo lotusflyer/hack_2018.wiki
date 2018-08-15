@@ -6,7 +6,7 @@ An idiosyncratic and lightning tour through Data Science and doing Data Science 
 
 # Topics
 
-- Why care
+- why care
 - concepts and locating data science on the map
 - steps in a simple data science project
 - open source tools
