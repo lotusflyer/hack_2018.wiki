@@ -1,6 +1,6 @@
 # What is Statistics? (#2)
 
-Statistics is a branch of mathematics dealing with the collection, organization, analysis, interpretation and presentation of data.[1][2] In applying statistics to, for example, a scientific, industrial, or social problem, it is conventional to begin with a statistical population or a statistical model process to be studied. Populations can be diverse topics such as "all people living in a country" or "every atom composing a crystal". Statistics deals with all aspects of data including the planning of data collection in terms of the design of surveys and experiments
+Statistics is a branch of mathematics dealing with the collection, organization, analysis, interpretation and presentation of data. In applying statistics to, for example, a scientific, industrial, or social problem, it is conventional to begin with a statistical population or a statistical model process to be studied. Populations can be diverse topics such as "all people living in a country" or "every atom composing a crystal". Statistics deals with all aspects of data including the planning of data collection in terms of the design of surveys and experiments
 
 _Wikipedia_
 
@@ -18,5 +18,4 @@ _Wikipedia_
 - Examples of inferential statistics are: opinion polling, t-test, anova, linear regression
 - A robust and validated statistical model can be used to make justified predictions
 - Scientific theories can be tested using inferential statistics
-- Much of modern medicine is based on statistics and statistical tests
 - In my experience, the lack of absolute certainty is challenging - it makes people uncomfortable

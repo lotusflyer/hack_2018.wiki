@@ -28,10 +28,9 @@ _Wikipedia_
 - For many years Relational Algebra and the Relational Database was the key focus of _data modeling_
 - Data Science brings into play many more models of data
 - These models are often (but not always) mathematically centered
-- Data Science is closely related to Statistics -- some would say its a branch of statistics
-- Much, but not all, data science is concerned with predicting outcomes
+- Many times, but not always, data science is concerned with predicting outcomes
+- Machine learning - a key branch of data science - is closely related to statistics -- some would say its a branch of statistics
 - Many times, but not always, predictive models are built without regard to _understanding_ the phenomena being predicted
-- Machine Learning is a branch of Data Science and heavily relies on Statistics
 - Today's Artificial Intelligence is tightly coupled to Machine Learning
 
 

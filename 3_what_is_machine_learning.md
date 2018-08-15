@@ -7,7 +7,7 @@ _Wikipedia_
 ## Key Points
 
 - The goal of machine learning is to "teach" the computer to do something useful without having explicitly programed it. For example NVIDA has a self driving car that has been taught solely by example (videos and human drivers)
-- Machine Learning has been around for a while (it had a golden period in the 1990s and now a new golden period) and
+- Machine Learning has been around for a while (it had a golden period in the 1990s and now a new golden period)
 - Machine learning has been used in applications like financial fraud detection for many years
 - The algorithms used by machine learning are often grounded in statistics
 - Just as in statistics machine learning predictions are not expected to be perfect rather they are expected to be "mostly" accurate
@@ -16,9 +16,9 @@ _Wikipedia_
 - There are many machine learning models
 - Machine learning tasks can be categorized by whether the computer receives feedback during the learning (supervised) or not (unsupervised)
 - Much of the current excitement about machine learning and AI comes from artificial neural net applications
-- Artificial neural nets very roughly simulate a brain's neurons
+- Artificial neural nets very, very roughly simulate a brain's neurons
 - While these networks have been around since 1950s, enjoying a renewed interests in the 1970s, computational and hardware advances led to the "big bang" of neural nets in 2009 when GPUs were used to train the networks
 
 ## A brief editorial comment
 
-Machine learning plays an outsized role in data science. But its not the only game in town. In the largest and the most important sense data science includes many ways of working with data. For example, I've worked with geospatial visualizations of data. Or we have the use of data to _understand_ the underlying phenomena. Machine learning largely abandons that goal but it is still a very important use of data which can require sophisticated modeling and data manipulation. 
+Machine learning plays an outsized role in data science. But its not the only game in town. In the largest and the most important sense data science includes many ways of working with data. For example, I've worked with geospatial visualizations of data. Or we have the use of data to _understand_ the underlying phenomena. Machine learning largely abandons that goal but it is still a very important use of data which can require sophisticated modeling and data manipulation.
