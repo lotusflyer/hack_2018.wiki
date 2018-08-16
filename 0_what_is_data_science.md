@@ -8,7 +8,7 @@
 - It's often a quite different way of thinking about data than the usual relational model
 - It can quickly exceed the limit of everybody's favorite data analysis tool (Excel)
 - It can upset strongly held beliefs about what is going on
-- When its done well it embraces real world messiness
+- It's often messy and complex because the real world is messy and complex
 - The computer can see things we can't -- for example the computer can "see" in thousands of dimensions at one time
 
 ## Data Science is Valuable to the Public Good
