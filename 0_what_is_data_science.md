@@ -18,7 +18,7 @@ Data science is being widely applied in many industries. Examples include: Self-
 Not only is Data Science being applied in many commercial settings it has great relevance to the pursuit of public good.
 
 For example, the University of Chicago Data Science for the Public Good has delivered projects in the areas of:
-**- Environment,**
+- **Environment,**
 **- Criminal Justice,**
 **- Disaster Relief,**
 **- Economic Development,**
