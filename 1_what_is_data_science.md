@@ -1,7 +1,24 @@
 # What is Data Science?
 
-Not only is Data Science being applied in many commercial settings it has great relevance to the pursuit of public good. For example, the University of Chicago Data Science for the Public Good has delivered 100s of projects in the areas of
-- Environment,
+## Data Science is Annoying
+
+- Lots of Math can be involved
+- It thinks about and uses probabilities a lot
+- It can get complex fast and it's multi-disciplinary
+- It's often a quite different way of thinking about data than the usual relational model
+- It can quickly exceed the limit of everybody's favorite data analysis tool (Excel)
+- It can upset strongly held beliefs about what is going on
+- When its done well it embraces real world messiness
+- The computer can see things we can't -- for example the computer can "see" in thousands of dimensions at one time
+
+## Data Science is Valuable to the Public Good
+
+Data science is being widely applied in many industries. Examples include: Self-driving cars, conversational assistants such as Alexa, Google Translate, fraud detection, computer security, product recommendation, Spotify programming,
+
+Not only is Data Science being applied in many commercial settings it has great relevance to the pursuit of public good.
+
+For example, the University of Chicago Data Science for the Public Good has delivered projects in the areas of:
+- **Environment,
 - Criminal Justice,
 - Disaster Relief,
 - Economic Development,
@@ -13,7 +30,10 @@ Not only is Data Science being applied in many commercial settings it has great 
 - Social Services,
 - Transportation,
 - Infrastructure,
-- Public Safety
+- Public Safety**
+
+
+## High Level Definition
 
 Data science is an interdisciplinary field that uses scientific methods, processes, algorithms and systems to extract knowledge and insights from data in various forms, both structured and unstructured, similar to data mining.
 
@@ -22,6 +42,9 @@ Data science is a "concept to unify _statistics, data analysis, machine learning
 
 
 _Wikipedia_
+
+
+
 
 ## Some Key Points
 
