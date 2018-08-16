@@ -19,18 +19,18 @@ Not only is Data Science being applied in many commercial settings it has great 
 
 For example, the University of Chicago Data Science for the Public Good has delivered projects in the areas of:
 - **Environment,**
-**- Criminal Justice,**
-**- Disaster Relief,**
-**- Economic Development,**
-**- Education,**
-**- Energy,**
-**- Government Transparency,**
-**- Health,**
-**- International Development,**
-**- Social Services,**
-**- Transportation,**
-**- Infrastructure,**
-**- Public Safety**
+- ** Criminal Justice,**
+- ** Disaster Relief,**
+- ** Economic Development,**
+- ** Education,**
+- ** Energy,**
+- ** Government Transparency,**
+- ** Health,**
+- ** International Development,**
+- ** Social Services,**
+- ** Transportation,**
+- ** Infrastructure,**
+- ** Public Safety**
 
 
 ## High Level Definition
