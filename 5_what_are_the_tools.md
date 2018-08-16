@@ -8,8 +8,6 @@ Open Source Tools include RapidMiner, the statistics programming language R and 
 
 Commercial numerical analysis computing tools include MATLAB and Mathmatica.
 
-Even Microsoft Excel has plug-ins for Machine Learning which connect to Azure cloud services.
-
 Advanced Analytics tools can provide a drag and drop GUI or a programming language or both.
 
 In this demonstration we will focus on:
