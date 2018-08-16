@@ -25,7 +25,7 @@
 - In statistics this is known as EDA (exploratory data analysis)
 - Visualizations and descriptive statistics are quite useful
 - The machine learner may start to diverge here because she is not concerned with understanding the underlying phenomena -- rather she wants to make the most accurate predictions possible.
-- On the other hand, others want to understand why the data is the way it is or use to guide policies and decisions
+- On the other hand, others want to understand why the data is the way it is or use results to guide policies and decisions
 
 # NB4: Models and Predictions
 - The development of a robust prediction model takes a decent amount of work -- more than is sometime expected
