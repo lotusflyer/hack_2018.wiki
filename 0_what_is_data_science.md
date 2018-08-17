@@ -1,6 +1,6 @@
 # What is Data Science?
 
-## Data Science is Annoying
+## Data Science is a bit Weird
 
 - Lots of Math can be involved
 - It thinks about and uses probabilities a lot
@@ -11,9 +11,9 @@
 - It's often messy and complex because the real world is messy and complex
 - The computer can see things we can't -- for example the computer can "see" in thousands of dimensions at one time
 
-## Data Science is Valuable to the Public Good
+## Data Science is Valuable and Important to the Public Good
 
-Data science is being widely applied in many industries. Examples include: Self-driving cars, conversational assistants such as Alexa, Google Translate, fraud detection, computer security, product recommendation, Spotify programming,
+Data science is being widely applied in many industries. Examples include: Self-driving cars, conversational assistants such as Alexa, Google Translate, fraud detection, computer security, product recommendation, Spotify programming, and many other applications.
 
 Not only is Data Science being applied in many commercial settings it has great relevance to the pursuit of public good.
 
@@ -55,6 +55,3 @@ _Wikipedia_
 - Machine learning -- is closely related to statistics -- some would say it _is_ a branch of statistics
 - Many times, but not always, predictive models are built without regard to _understanding_ the phenomena being predicted
 - Today's Artificial Intelligence is tightly coupled to Machine Learning
-
-
-
