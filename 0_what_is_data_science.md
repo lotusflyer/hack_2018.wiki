@@ -1,6 +1,6 @@
 # What is Data Science?
 
-## Data Science is a bit Weird
+## Data Science is a Bit Weird
 
 - Lots of Math can be involved
 - It thinks about and uses probabilities a lot
